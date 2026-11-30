@@ -5,7 +5,7 @@ version = 4
 [[package]]
 name = "actautoma"
 version = "0.1.0"
-source = "git+https://github.com/grosjeanbaptiste/actautoma?rev=5757c49249171188f6a82d36f8b5116515097736#5757c49249171188f6a82d36f8b5116515097736"
+source = "git+https://github.com/grosjeanbaptiste/actautoma?rev=844e575b277f47645cca64ac6765e9390f09b829#844e575b277f47645cca64ac6765e9390f09b829"
 dependencies = [
  "actpath",
  "serde_json",
