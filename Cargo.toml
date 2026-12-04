@@ -9,7 +9,7 @@ serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 ureq = "2"
 thiserror = "2"
-actautoma = { git = "https://github.com/grosjeanbaptiste/actautoma", rev = "ceb741492c118daf64517980081cf59dca2dd40e" }
+actautoma = { git = "https://github.com/grosjeanbaptiste/actautoma", rev = "b576e0dfdc66f3254b09c2bc8192d9a55a0e83f6" }
 
 [dev-dependencies]
 tempfile = "3"
